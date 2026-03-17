@@ -1,0 +1,23 @@
+name: DesktopUtility
+options:
+  bundleIdPrefix: com.omnibox
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+
+targets:
+  DesktopUtility:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - DesktopUtility
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.omnibox.DesktopUtility
+        SWIFT_VERSION: 5.9
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        INFOPLIST_FILE: DesktopUtility/App/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
